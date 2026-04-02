@@ -1,0 +1,5 @@
+com\hospital\backend\model\User.class
+com\hospital\backend\BackendApplication$1.class
+com\hospital\backend\controller\AuthController.class
+com\hospital\backend\BackendApplication.class
+com\hospital\backend\repository\UserRepository.class
